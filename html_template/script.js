@@ -3,6 +3,10 @@ const counterEl = document.querySelector("#counter .text-2xl");
 const incrementEl = document.getElementById("increment");
 const decrementEl = document.getElementById("decrement"); 
 
+//action identifier
+const INCREMENT = "increment";
+const DECREMENT = "decrement";
+
 
 //intial state
 const intialstate = {
@@ -11,15 +15,15 @@ const intialstate = {
 
 //create reducer function
 function counterReducer(state = intialstate,action){
-    if(action.type === "increment"){
+    if(action.type === INCREMENT){
         return{
             ...state,
-            value:state.value+1,
+            value:state.value + action.payloads,
         }
-    }else if(action.type === "decrement"){
+    }else if(action.type === DECREMENT){
         return {
             ...state,
-            value: state.value-1
+            value: state.value - action.payloads
         }
     }else{
         return state;
@@ -41,12 +45,14 @@ store.subscribe(render);
 incrementEl.addEventListener("click",() =>{
     // console.log("clicked increment")
     store.dispatch({
-        type:"increment"
+        type:INCREMENT,
+        payloads:5
     })
 })
 
 decrementEl.addEventListener("click",() =>{
     store.dispatch({
-        type:"decrement"
+        type:DECREMENT,
+        payloads:2
     })
 })
