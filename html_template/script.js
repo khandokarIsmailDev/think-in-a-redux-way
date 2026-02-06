@@ -7,6 +7,21 @@ const decrementEl = document.getElementById("decrement");
 const INCREMENT = "increment";
 const DECREMENT = "decrement";
 
+//action creators
+const increment = (value) =>{
+    return{
+        type:INCREMENT,
+        payloads:value
+    }
+}
+
+const decrement = (value) =>{
+    return{
+        type:DECREMENT,
+        payloads:value
+    }
+}
+
 
 //intial state
 const intialstate = {
@@ -42,17 +57,11 @@ const render = () =>{
 store.subscribe(render);
 
 //button click listeners
-incrementEl.addEventListener("click",() =>{
+incrementEl.addEventListener("click",(value) =>{
     // console.log("clicked increment")
-    store.dispatch({
-        type:INCREMENT,
-        payloads:5
-    })
+    store.dispatch(increment(5))
 })
 
-decrementEl.addEventListener("click",() =>{
-    store.dispatch({
-        type:DECREMENT,
-        payloads:2
-    })
+decrementEl.addEventListener("click",(value) =>{
+    store.dispatch(decrement(2))
 })
