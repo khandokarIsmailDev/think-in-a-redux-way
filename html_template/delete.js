@@ -1,10 +1,10 @@
-let arr = [1,2,3,4,5];
+// let arr = [1,2,3,4,5];
 // let result = arr.forEach((a) =>{
 //     console.log(a+1)
 // })
 // // console.log(result)
 
-let arr2 = arr;
+// let arr2 = arr;
 
 // arr2[0] = "botto";
 // console.log(arr[0])
@@ -143,3 +143,341 @@ let personArr = [person1,person2,person3];
 // console.log(findDuplicates(nums))
 
 
+// function findDuplicates(arr){
+//     const hashMap = {};
+//     const duplicates = [];
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) +1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] >1){
+//             duplicates.push(parseInt(key));
+//         }
+//     }
+//     return duplicates;
+// }
+
+// const arr34 = [3,4,2,5,4,8,2]
+// console.log(findDuplicates(arr34));
+
+// function duplicateFinder(arr){
+//     const hashMap = {};
+//     const duplicates = [];
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] ||0) +1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] > 1){
+//             duplicates.push(parseInt(key));
+//         }
+//     }
+//     return duplicates;
+// }
+
+// const arr = [3,1,2,4,3,6,4,2]
+// console.log(duplicateFinder(arr));
+
+
+// function findDuplicates(arr){
+//     const hashMap = {};
+//     const duplicatesArr = [];
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) + 1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] > 1){
+//             duplicatesArr.push(parseInt(key));
+//         }
+//     }
+
+//     return duplicatesArr;
+// }
+
+// const arr = [4,3,4,5,2,4,5,3,9]
+// console.log(findDuplicates(arr))
+
+// function findFirstUniqueElement(arr){
+//     const hashMap = {};
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) +1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] === 1){
+//             return key;
+//         }
+//     }
+
+//     return -1;
+// }
+
+// const arr = [3,4,5,3,5,7,4]
+// console.log(findFirstUniqueElement(arr))
+
+
+// function findUniqe(arr){
+//     const hashMap = {};
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) + 1;
+//     }
+//     for(let num of arr){
+//         if(hashMap[num] === 1){
+//             return num;
+//         }
+//     }
+//     return -1;
+// }
+
+// const nums = [ 35, 6, 7, 4, 5, 6];
+// console.log(findUniqe(nums));
+
+// function twoSum(nums,target){
+//     const hashMap = {};
+
+//     for(let i=0; i<nums.length; i++){
+//         const compliment = target - nums[i];
+//     }
+// }
+
+// const uniqe = {
+//     1:"ismail",
+//     2:"two"
+// }
+
+// console.log(uniqe["1"])
+
+
+// function twoSum(nums,target){
+//     const hashMap = {};
+
+//     for(let i=0;i<nums.length;i++){
+//         const compliment = target-nums[i];
+
+//         if(compliment in hashMap){
+//             return [hashMap[compliment],i]
+//         }
+
+//         hashMap[nums[i]] = i;
+//     }
+// }
+
+// const nums = [2,4,5,6]
+// const target = 8;
+// console.log(twoSum(nums,target))
+
+// function twoSum(nums,target){
+//     const hashMap ={};
+
+//     for(let i=0; i<nums.length; i++){
+//         const compliment = target - nums[i];
+
+//         if(compliment in hashMap){
+//             return [hashMap[compliment],i]
+//         }
+
+//         hashMap[nums[i]] = i
+//     }
+//     return []
+// }
+
+// const nums = [2,4,5,6]
+// const target = 8;
+// console.log(twoSum(nums,target))
+
+// function twoSum(nums,target){
+//     const hashMap = {};
+
+//     for(let i=0; i<nums.length; i++){
+//         const compliment = target - nums[i];
+
+//         if(compliment in hashMap){
+//             return [hashMap[compliment],i]
+//         }
+
+//         hashMap[nums[i]] = i
+//     }
+//     return []
+// }
+
+
+// const nums = [2,4,5,6]
+// const target = 8;
+// console.log(twoSum(nums,target))
+
+
+// function twoSum(nums,target){
+//     const hashMap ={};
+    
+//     for(let i=0; i<nums.length; i++){
+//         const compliment = target - nums[i];
+
+//         if(compliment in hashMap){
+//             return [hashMap[compliment],i]
+//         }
+
+//         hashMap[nums[i]] = i
+//     }
+//     return []
+// }
+
+// const nums = [2,3,4,2,4,5,6];
+// const target = 11;
+// console.log(twoSum(nums,target))
+
+
+// function twoSum(nums,target){
+//     const hashMap ={};
+
+//     for(let i=0; i<nums.length; i++){
+//         const compliment = target - nums[i];
+
+//         if(compliment in hashMap){
+//             return [hashMap[compliment],i]
+//         }
+//         hashMap[nums[i]] = i
+//     }
+//     return [];
+// }
+
+// const nums = [2,3,4,51,6,3];
+// const target = 54;
+
+// console.log(twoSum(nums,target))
+
+// function isAnagram(s,t){
+//     if(s.length !== t.length){
+//         return false;
+//     }
+
+//     const count = {};
+//     for(let char of s){
+//         count[char] = (count[char] || 0) +1;
+//     }
+//     for(let char of t){
+//         if(!count[char]) return false;
+//         count[char]--;
+//     }
+
+//     return true;
+// }
+
+// function isAnagram(s,t){
+//     if(s.length !== t.length) return false;
+
+//     const count = {};
+
+//     for(let char of s){
+//         count[char] = (count[char] || 0 ) + 1;
+//     }
+
+//     for(let char of t){
+//         if(!count[char]) return false;
+//         count[char]--;
+//     }
+
+//     return true;
+// }
+
+// let first = "aamrs";
+// let sec = "maraw";
+// console.log(isAnagram(first,sec))
+
+// function isAnagram(s,t){
+//     if(s.length !== t.length) return false;
+    
+//     const count = {};
+
+//     for(let char of s){
+//         count[char] = (count[char] || 0) + 1;
+//     }
+
+//     for(let char of t){
+//         if(!count[char]) return false;
+//         count[char]--;
+//     }
+//     return true;
+// }
+
+
+// console.log(isAnagram("listen", "silent")); // Output: true
+// console.log(isAnagram("rat", "car")); // Output: false
+
+// function groupAnagram(strs){
+//     const hashMap = {};
+
+//     for(let str of strs){
+//         const sortedStr = str.split('').sort().join('');
+
+//         if(!hashMap[sortedStr]) {
+//             hashMap[sortedStr] = []
+//         }
+
+//         hashMap[sortedStr].push(str)
+//     }
+
+//     return (hashMap);
+// }
+// console.log(groupAnagram(['eat','tan','nat','bat','ate']))
+
+
+// function groupAnagram(strs){
+//     const hashMap = {};
+
+//     for(let str of strs){
+//         const sortedStr = str.split('').sort().join('');
+
+//         if(!hashMap[sortedStr]){
+//             hashMap[sortedStr] = [];
+//         }
+//         hashMap[sortedStr].push(str);
+//     }
+//     return Object.values(hashMap);
+// }
+
+// console.log(groupAnagram(['eat','tan','nat','bat','ate']))
+
+// function groupAnagram(strs){
+//     const hashMap = {};
+
+//     for(let str of strs){
+//         const sortedStr = str.split('').sort().join('');
+
+//         if(!hashMap[sortedStr]){
+//             hashMap[sortedStr] = [];
+//         }
+//         hashMap[sortedStr].push(str);
+//     }
+
+//     return Object.values(hashMap);
+// }
+
+// console.log(groupAnagram(['eat','tan','nat','bat','ate']))
+
+// function isAnagram(s,t){
+//     if(s.length !== t.length) return false;
+
+//     const count = {};
+
+//     for(let char of s){
+//         count[char] = (count[char] || 0) +1;
+//     }
+
+//     for(let char of t){
+//         if(!count[char]) return false;
+//         count[char]--;
+//     }
+
+//     return true;
+// }
+
+
+// console.log(isAnagram("Listen", "silent")); // Output: true
+// console.log(isAnagram("rat", "car")); // Output: false
