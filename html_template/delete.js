@@ -481,3 +481,109 @@ let personArr = [person1,person2,person3];
 
 // console.log(isAnagram("Listen", "silent")); // Output: true
 // console.log(isAnagram("rat", "car")); // Output: false
+
+// function isAnagram(s,t){
+//     if(s.length !== t.length) return false;
+//     const count = {};
+
+//     for(let char of s){
+//         count[char] = (count[char] || 0) +1;
+//     }
+
+//     for(let char of t){
+//         if(!count[char]) return false;
+//         count[char]--;
+//     }
+
+//     return true;
+// }
+
+// console.log(isAnagram('listen','silents'))
+
+// function groupAnagram(strs){
+//     const hashMap = {};
+
+//     for(let str of strs){
+//         const sortedStr = str.split('').sort().join('');
+
+//         if(!hashMap[sortedStr]){
+//             hashMap[sortedStr] = [];
+//         }
+
+//         hashMap[sortedStr].push(str);
+//     }
+//     return Object.values(hashMap);
+// }
+// console.log(groupAnagram(['eat','tan','nat','bat','ate']))
+
+// function groupAnagram(strs){
+//     const hashMap = {};
+//     for(let str of strs){
+//         const sortedStr = str.split('').sort().join('');
+
+//         if(!hashMap[sortedStr]){
+//             hashMap[sortedStr] = [];
+//         }
+//         hashMap[sortedStr].push(str);
+//     }
+//     return Object.values()
+// }
+
+// function twoSum(nums,target){
+//     const hashMap = {};
+
+//     for(let i =0; i<nums.length; i++){
+//         const compliement = target - nums[i];
+
+//         if(compliement in hashMap){
+//             return [hashMap[compliement],i]
+//         }
+//         hashMap[nums[i]]= i 
+//     }
+//     return [];
+// }
+
+// let nums = [2,3,6,7,8];
+// let target = 14;
+
+// console.log(twoSum(nums,target));
+
+
+// function twoSum(nums,target){
+//     const hashMap = {};
+
+//     for(let i=0; i<nums.length; i++){
+//         const compliemnet = target - nums[i];
+
+//         if(compliemnet in hashMap){
+//             return [hashMap[compliemnet],i];
+//         }
+//         hashMap[nums[i]] = i;
+//     }
+//     return [];
+// }
+// let nums = [2,3,6,7,8];
+// let target = 14;
+
+// console.log(twoSum(nums,target));
+
+
+// function findDuplicates(arr){
+//     const hashMap = {};
+//     const duplicates = [];
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) + 1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] > 1){
+//             duplicates.push(parseInt(key));
+//         }
+//     }
+//     return duplicates;
+
+// }
+// const nums = [4, 5, 6, 7, 4, 5];
+// console.log(findDuplicates(nums));
+
