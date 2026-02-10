@@ -587,3 +587,160 @@ let personArr = [person1,person2,person3];
 // const nums = [4, 5, 6, 7, 4, 5];
 // console.log(findDuplicates(nums));
 
+// function findDuplicates(nums){
+//     const hashMap = {};
+//     const duplicates = [];
+
+//     for(let num of nums){
+//         hashMap[num] = (hashMap[num] || 0) +1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] > 1){
+//             duplicates.push(parseInt(key));
+//         }
+//     }
+//     return duplicates;
+// }
+
+// const nums = [4, 5, 6, 7, 4,6, 5];
+// console.log(findDuplicates(nums));
+
+// function findDuplicates(arr){
+//     const hashMap = {};
+//     const duplicates = [];
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) +1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] > 1){
+//             duplicates.push(parseInt(key));
+//         }
+//     }
+//     return duplicates;
+// }
+// console.log(findDuplicates([2,3,4,2,5,4,7]))
+
+
+// function findDuplicates(arr){
+//     const hashMap = {};
+//     const duplicates = [];
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) + 1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] > 1){
+//             duplicates.push(parseInt(key));
+//         }
+//     }
+//     return duplicates;
+// }
+
+// console.log(findDuplicates([3,4,5,6,6,2,2,8,3,2]))
+
+
+// function findDuplicates(arr){
+//     const hashMap = {};
+//      const duplicates = [];
+
+//      for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) +1;
+//      }
+
+//      for(let key in hashMap){
+//         if(hashMap[key] > 1){
+//             duplicates.push(parseInt(key));
+//         }
+//      }
+//      return duplicates;
+// }
+
+// console.log(findDuplicates([2,3,4,5,5,6,9,2,0]))
+
+// function findUniqe(arr){
+//     const hashMap ={};
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] || 0) +1;
+//     }
+
+//     for(let key in hashMap){
+//         if(hashMap[key] === 1){
+//             return key;
+//         }
+//     }
+//     return -1;
+// }
+
+// console.log(findUniqe([2,3,4,4,2,6]))
+
+// function findUniqe(arr){
+//     const hashMap = {};
+
+//     for(let num of arr){
+//         hashMap[num] = (hashMap[num] ||0) +1;
+//     }
+
+//     for(let num of arr){
+//         if(hashMap[num] === 1){
+//             return num;
+//         }
+//     }
+
+//     return -1;
+// }
+
+// console.log(findUniqe([2,3,4,5,2,4,3]))
+
+// function towSum(nums,target){
+//     const hashMap = {};
+
+//     for(let i=0; i<nums.length; i++){
+//         const compliement = target - nums[i];
+
+//         if(compliement in hashMap){
+//             return [hashMap[compliement],i]
+//         }
+
+//         hashMap[nums[i]] = i;
+//     }
+//     return [];
+// }
+
+// console.log(towSum([2,3,3,5,7,1,9,3],9))
+
+// function twoSum(nums,target){
+//     const hashMap = {};
+
+//     for(let i=0; i<nums.length; i++){
+//         const compliement = target - nums[i];
+
+//         if(compliement in hashMap){
+//             return [hashMap[compliement],i]
+//         }
+//         hashMap[nums[i]] = i;
+//     }
+//     return [];
+// }
+
+// console.log(twoSum([3,4,5,5,6,1],5))
+
+// function twoSum(nums,target){
+//     const hashMap = {};
+
+//     for(let i=0; i<nums.length; i++){
+//          const compliemnt = target -nums[i];
+
+//          if(compliemnt in hashMap){
+//             return [hashMap[compliemnt],i]
+//          }
+//          hashMap[nums[i]] = i;
+//     }
+//     return [];
+// }
+// console.log(twoSum([2,4,55,6,6,2],61))
+
